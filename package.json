@@ -1,0 +1,22 @@
+{
+  "name": "urban-air-quality-predictor",
+  "version": "1.0.0",
+  "description": "A complete full-stack application for monitoring and predicting urban air quality",
+  "main": "index.js",
+  "scripts": {
+    "start": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-deps": "cd frontend && npm install",
+    "backend": "cd backend && python run.py"
+  },
+  "keywords": [
+    "air-quality",
+    "prediction",
+    "machine-learning",
+    "react",
+    "flask"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}
